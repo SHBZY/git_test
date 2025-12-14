@@ -12,4 +12,6 @@ def plot_data(x, y, title="Data Plot", xlabel="X-axis", ylabel="Y-axis"):
 if __name__ == "__main__":
     x = np.linspace(0, 10, 100)
     y = np.sin(x)
+
+    
     plot_data(x, y, title="Sine Wave", xlabel="Angle (radians)", ylabel="Sine Value1111")
